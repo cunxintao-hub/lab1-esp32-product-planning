@@ -1,0 +1,23 @@
+# Lab1 实验环境依赖（Python 3.12）
+requests==2.34.2
+beautifulsoup4==4.15.0
+lxml==6.2.1
+pandas==3.1.2
+numpy==2.5.5
+mesa==3.5.4
+matplotlib==3.11.2
+playwright==1.66.0
+python-docx==1.2.0
+pymupdf>=1.25
+
+# 安装后需执行（Playwright 默认下载 chromium；本机已用本地 Edge 通道，可跳过）
+#   playwright install chromium
+#
+# 运行顺序：
+#   python src/crawler.py --source m5stack  --out data/competitors_raw.csv
+#   python src/crawler.py --source github   --out data/reviews_raw.csv
+#   python src/crawler.py --source industry --out data/industry_raw.csv
+#   python src/clean_analysis.py
+#   python src/abm_model.py --rounds 1000 --consumers 500 --seed 42
+#   python src/make_figures.py
+#   python src/build_report.py

@@ -1,0 +1,259 @@
+{
+  "清洗统计": {
+    "原始商品数": 695,
+    "剔除_无价格": 0,
+    "剔除_配件与耗材": 517,
+    "剔除_非ESP32主控": 68,
+    "剔除_价格异常": 2,
+    "去重后整机样本": 108,
+    "汇率": 7.2
+  },
+  "评论统计": {
+    "评论总数": 175,
+    "脱敏命中": 2,
+    "仓库分布": {
+      "78/xiaozhi-esp32": 116,
+      "esphome/esphome": 6,
+      "kmay89/securaCV": 5,
+      "jtenniswood/espcontrol": 2,
+      "openai/openai-live-esp32": 2
+    },
+    "状态分布": {
+      "closed": 117,
+      "open": 58
+    },
+    "平均评论数": 6.9
+  },
+  "价格总览": {
+    "样本数": 108,
+    "均价": 293.8,
+    "中位数": 269.3,
+    "P25": 143.6,
+    "P75": 359.4,
+    "最低": 42.8,
+    "最高": 1116.0,
+    "百元内占比": 12.0
+  },
+  "价格分档": [
+    {
+      "档位": "入门级(≤100元)",
+      "数量": 13,
+      "占比": 12.0,
+      "均价": 71.8,
+      "代表型号": "[EOL] M5StickC ESP32-PICO Mini IoT Development Kit、M5Stack NanoC6 Dev Kit、M5Stack NanoH2 Dev Kit (ESP32-H2)"
+    },
+    {
+      "档位": "中端(100~250元)",
+      "数量": 39,
+      "占比": 36.1,
+      "均价": 161.3,
+      "代表型号": "M5StickC PLUS SE Mini IoT Dev Kit (ESP32-PICO)、M5StickS3 ESP32S3 Mini IoT Dev Kit、[EOL] M5StickC PLUS2 ESP32 Mini IoT Development Kit"
+    },
+    {
+      "档位": "高端(>250元)",
+      "数量": 56,
+      "占比": 51.9,
+      "均价": 437.6,
+      "代表型号": "M5Stack Tab5 IoT Development Kit (ESP32-P4)、M5Stack LLM630 Compute Kit (AX630C)、[EOL] M5PaperS3 ESP32S3 Development Kit (960x540, 4.7\" eInk Display, 235 ppi)"
+    }
+  ],
+  "主控芯片统计": [
+    {
+      "主控芯片": "ESP32",
+      "产品数": 69,
+      "均价": 298.1,
+      "平均功能数": 3.49
+    },
+    {
+      "主控芯片": "ESP32-S3",
+      "产品数": 34,
+      "均价": 274.2,
+      "平均功能数": 3.94
+    },
+    {
+      "主控芯片": "ESP32-C6",
+      "产品数": 4,
+      "均价": 352.3,
+      "平均功能数": 5.0
+    },
+    {
+      "主控芯片": "ESP32-P4",
+      "产品数": 1,
+      "均价": 424.8,
+      "平均功能数": 4.0
+    }
+  ],
+  "功能覆盖": {
+    "语音": 75,
+    "图像": 29,
+    "环境传感": 56,
+    "姿态传感": 63,
+    "显示": 69,
+    "无线": 107
+  },
+  "功能覆盖率": {
+    "语音": 69.4,
+    "图像": 26.9,
+    "环境传感": 51.9,
+    "姿态传感": 58.3,
+    "显示": 63.9,
+    "无线": 99.1
+  },
+  "痛点Top": [
+    [
+      "接口/兼容问题",
+      38
+    ],
+    [
+      "识别精度低",
+      24
+    ],
+    [
+      "续航短",
+      13
+    ],
+    [
+      "功能单一",
+      12
+    ],
+    [
+      "体积重量大",
+      4
+    ],
+    [
+      "无标准外壳",
+      3
+    ],
+    [
+      "价格偏高",
+      2
+    ],
+    [
+      "散热差",
+      1
+    ]
+  ],
+  "需求Top": [
+    [
+      "多模态功能",
+      70
+    ],
+    [
+      "开源可二次开发",
+      27
+    ],
+    [
+      "长续航",
+      14
+    ],
+    [
+      "轻量化便携",
+      8
+    ],
+    [
+      "外观简约耐磨",
+      8
+    ]
+  ],
+  "代表帖": [
+    {
+      "标题": "ESP32 firmware (esphome-v1): testing and feedback",
+      "正文": "ESP32 firmware (esphome-v1): testing and feedback。The ESP32 firmware for VisionState is released with the app (now **0.15.0b8**, firmware **1.1.0** on the line `esphome-v1`: updating is *Install* in ESPHome). This issue is for testing it on real boards and for feedback. How to set one up: the guide in the app (*Set one up with ESPHome*, under a new sensor's sound or image source) and [`esphome/REA",
+      "评论数": 95,
+      "创建时间": "2026-11-10",
+      "仓库": "oleost/VisionState"
+    },
+    {
+      "标题": "Refactor: Use esp_video component",
+      "正文": "Refactor: Use esp_video component。## 简介 当前 PR 重构原有的摄像头部分，使用 [`esp_video`](https://components.espressif.com/components/espressif/esp_video/versions/1.2.0/readme) 组件替代 [`esp32-camera`](https://components.espressif.com/components/espressif/esp32-camera/versions/2.1.2/readme) 组件，使用 [`esp_new_jpeg`](https://components.espressif.com/components/espressif/esp_new_jpeg/versions/0.6.1/readme) 组件实现软件 JPEG En",
+      "评论数": 56,
+      "创建时间": "2025-09-28",
+      "仓库": "78/xiaozhi-esp32"
+    },
+    {
+      "标题": "compact-wifi-s3-cam + ov3660 crash when calling mcp tool to open camera",
+      "正文": "compact-wifi-s3-cam + ov3660 crash when calling mcp tool to open camera。### Answers checklist. - [x] I have read the documentation [XiaoZhi AI Programming Guide](https://ccnphfhqs21z.feishu.cn/wiki/F5krwD16viZoF0kKkvDcrZNYnhb) and the issue is not addressed there. - [x] I have updated my branch (master or release) to the latest version and checked that the issue is present there. - [x] I have sear",
+      "评论数": 31,
+      "创建时间": "2025-12-20",
+      "仓库": "78/xiaozhi-esp32"
+    },
+    {
+      "标题": "P4+C5配网问题 wireless-tag-wtp4c5mp07s",
+      "正文": "P4+C5配网问题 wireless-tag-wtp4c5mp07s。1，softap配网，第一次进入配网没问题，在输入账号密码的后后会崩溃 P4日志： [2026-03-02 15:51:44.856]# RECV ASCII> ESP-ROM:esp32p4-eco2-20240710 Build:Jul 10 2024 rst:0x1 (POWERON),boot:0xf (SPI_FAST_FLASH_BOOT) SPI mode:DIO, clock div:1 load:0x4ff33ce0,len:0x5a0 load:0x4ff29ed0,len:0xca0 load:0x4ff2cbd0,len:0x3160 entry 0x4ff29ed0 I (46) hex_psram: vendor id : 0x0d (AP) I (46) hex_psram: Latency",
+      "评论数": 23,
+      "创建时间": "2026-03-02",
+      "仓库": "78/xiaozhi-esp32"
+    },
+    {
+      "标题": "Adds battery power to the current board",
+      "正文": "Adds battery power to the current board。Adds battery power to the current board",
+      "评论数": 20,
+      "创建时间": "2025-02-28",
+      "仓库": "78/xiaozhi-esp32"
+    },
+    {
+      "标题": "[Board Support] Support for Waveshare ESP32-S3-Touch-LCD-3.5B-C",
+      "正文": "[Board Support] Support for Waveshare ESP32-S3-Touch-LCD-3.5B-C。Hello! I would like to request official support for the **Waveshare ESP32-S3-Touch-LCD-3.5B-C** board. **What I tried:** I downloaded and flashed the firmware for the `waveshare-esp32-s3-touch-lcd-3.5b` (Release version: v2.2.6). **The Issue:** Unfortunately, it did not work properly. Specifically: - The mouth animation of the face em",
+      "评论数": 19,
+      "创建时间": "2026-07-06",
+      "仓库": "78/xiaozhi-esp32"
+    }
+  ],
+  "代表机型": [
+    {
+      "型号": "M5StickC PLUS SE Mini IoT …",
+      "主控芯片": "ESP32",
+      "多模态功能": "语音+环境传感+姿态+显示+无线",
+      "售价USD": 19.0,
+      "售价元": 136.8,
+      "上架时间": "2026-07-17",
+      "功能数": 5
+    },
+    {
+      "型号": "CoreS3 Lite ESP32S3 IoT De…",
+      "主控芯片": "ESP32-S3",
+      "多模态功能": "语音+图像+姿态+显示+无线",
+      "售价USD": 44.0,
+      "售价元": 316.8,
+      "上架时间": "2026-12-14",
+      "功能数": 5
+    },
+    {
+      "型号": "CoreS3 ESP32S3 IoT Develop…",
+      "主控芯片": "ESP32-S3",
+      "多模态功能": "语音+图像+姿态+显示+无线",
+      "售价USD": 59.9,
+      "售价元": 431.3,
+      "上架时间": "2023-05-04",
+      "功能数": 5
+    },
+    {
+      "型号": "M5GO IoT Starter Kit V2.7",
+      "主控芯片": "ESP32",
+      "多模态功能": "语音+环境传感+姿态+显示+无线",
+      "售价USD": 75.0,
+      "售价元": 540.0,
+      "上架时间": "2021-11-26",
+      "功能数": 5
+    },
+    {
+      "型号": "LLM630 Compute Kit (AX630C…",
+      "主控芯片": "ESP32-C6",
+      "多模态功能": "语音+图像+环境传感+姿态+显示+无线",
+      "售价USD": 99.9,
+      "售价元": 719.3,
+      "上架时间": "2025-01-17",
+      "功能数": 6
+    },
+    {
+      "型号": "Chan AI Desktop Robot Kit …",
+      "主控芯片": "ESP32-S3",
+      "多模态功能": "语音+图像+姿态+显示+无线",
+      "售价USD": 125.0,
+      "售价元": 900.0,
+      "上架时间": "2026-05-08",
+      "功能数": 5
+    }
+  ],
+  "BOM合计": 55.0
+}
